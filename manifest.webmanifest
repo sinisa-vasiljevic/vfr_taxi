@@ -2,6 +2,7 @@
   "name": "VfR Taxi",
   "short_name": "VfR Taxi",
   "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#f6c900",
   "theme_color": "#f6c900",
